@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Fixed
+
+- **Overlay icons under `make dev`.** The dev server never found the
+  Material Symbols font that `make dev` downloads to `bin/fonts`, so
+  overlay icons were drawn as their names (e.g. "photo_camera" before the
+  photo date). The renderer now also looks there, after the Docker paths
+  ([#71](https://github.com/aitjcize/esp32-photoframe-server/issues/71)).
+
 ### Changed
 
 - **A frame never widens its own pool.** Whatever a frame currently draws
